@@ -443,7 +443,7 @@ window.confirmPrediction = () => {
           <p style="font-size: 0.75rem; color: #94a3b8; margin-bottom: 0.8rem;">
             Remember: The stars incline, they do not compel. DYOR! 👠
           </p>
-          <p style="font-size: 0.7rem; color: #64748b; margin-bottom: 0.8rem;">Made with 💜 by Ksu 👠</p>
+          <p style="font-size: 0.7rem; color: #64748b; margin-bottom: 0.8rem;">Made with 💜 by Vault3</p>
           <button class="btn" style="font-size: 0.9rem; padding: 0.8rem 2.5rem;" onclick="this.closest('.modal-overlay').remove()">Close</button>
         </div>
         
