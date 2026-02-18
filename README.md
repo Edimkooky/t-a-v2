@@ -1,2 +1,2 @@
-# t-a-v2
-Real planetary calculations for crypto
+# token-astr2
+Created with CodeSandbox
